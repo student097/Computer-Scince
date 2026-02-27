@@ -1,0 +1,44 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html>
+
+<head>
+<title>Department Website - About</title>
+</head>
+
+<body>
+
+<hr>
+
+<h1>
+<img src="images/about.png" width="30">
+About Our Department
+</h1>
+
+<p>
+Our department provides quality education in Computer Science and Information Technology.
+We prepare students for professional careers.
+</p>
+
+<h2>Vision</h2>
+
+<ul>
+<li>Provide quality education</li>
+<li>Develop skilled graduates</li>
+<li>Promote research</li>
+</ul>
+
+<h2>Mission</h2>
+
+<ul>
+<li>Encourage innovation</li>
+<li>Support students</li>
+<li>Improve technical skills</li>
+</ul>
+
+<blockquote>
+We are committed to excellence and student success.
+<br>— Head of Department
+</blockquote>
+
+</body>
+</html>
